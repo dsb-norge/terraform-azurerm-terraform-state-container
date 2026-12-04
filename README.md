@@ -5,6 +5,7 @@ Module has following features:
 
 - Create resource group for storage account.  
 - Create storage account with private container for state.  
+- Enable blob versioning and 30-day soft-delete retention for blobs and containers.
 - Create Delete lock on resources.  
 - Create network rules for storage account.  
 - Tag resources with createBy and costCenter tags.  

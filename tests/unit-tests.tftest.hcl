@@ -561,6 +561,15 @@ run "state_container_name_default_value" {
   }
 }
 
+run "container_delete_retention_is_30_days" {
+  command = plan
+
+  assert {
+    error_message = "Container soft delete retention must be 30 days."
+    condition     = azurerm_storage_account.tfstate.blob_properties[0].container_delete_retention_policy[0].days == 30
+  }
+}
+
 
 #TODO: uncomment blocks below when terraform test can handle pervent_destroy behavior
 /*
