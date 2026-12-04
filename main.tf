@@ -48,6 +48,10 @@ resource "azurerm_storage_account" "tfstate" {
     last_access_time_enabled      = true
     versioning_enabled            = true
 
+    container_delete_retention_policy {
+      days = 30
+    }
+
     delete_retention_policy {
       days = 30
     }
