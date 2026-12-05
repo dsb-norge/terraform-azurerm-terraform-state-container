@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.0](https://github.com/dsb-norge/terraform-azurerm-terraform-state-container/compare/v3.0.1...v3.1.0) (2026-12-05)
+
+
+### Features
+
+* enable 30-day container soft delete ([c01a8e7](https://github.com/dsb-norge/terraform-azurerm-terraform-state-container/commit/c01a8e7444c20f5ac04509fffb8d46f7c793c11b))
+
 ## [3.0.1](https://github.com/dsb-norge/terraform-azurerm-terraform-state-container/compare/v3.0.0...v3.0.1) (2026-10-10)
 
 
