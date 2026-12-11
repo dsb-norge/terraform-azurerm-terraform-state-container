@@ -89,8 +89,8 @@ resource "azurerm_storage_account_network_rules" "tfstate" {
 }
 resource "azurerm_storage_container" "tfstate" {
   name                  = var.state_container_name
-  storage_account_name  = azurerm_storage_account.tfstate.name
   container_access_type = "private"
+  storage_account_name  = azurerm_storage_account.tfstate.name
   # tags not supported
   lifecycle {
     prevent_destroy = true
